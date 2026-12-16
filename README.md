@@ -18,7 +18,7 @@
 ## ⚡ Quick About Me:
 - 💻 **Main Focus**: Crafting high-performance web applications and automation engines.
 - 🎓 **Studies**: Computer Science & Engineering.
-- 🚀 **Current Project**: [Universal Cloud Print System (UCPS)](https://github.com/wahidfarhan/UniversalPrinter) - A cloud-spooled campus printing platform.
+- 🚀 **Current Project**: [Universal Cloud Print System (UCPS)](https://github.com/wahidfarhan/UCPS) - A cloud-spooled campus printing platform.
 - 🍕 **Fueled By**: Coffee, clean code, and a curious mind.
 - 💬 **Ask me about**: JavaScript, Python, Automation Scripts, or Arduino circuits!
 
